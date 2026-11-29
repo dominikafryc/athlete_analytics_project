@@ -23,7 +23,7 @@ The project has two layers that work together:
 
 The Python pipeline reads the dbt mart (`fct_daily_readiness`, through `load_mart()`) for the logic dbt already implements, and computes in Python only what is specific to ML (imputation, cycle-aware baselines, EWMA/ACWR, Z-scores, anomaly detection, the model, the weather gate and the recommendation engine). `run_pipeline.py` runs the steps in order: `dbt seed`, `dbt build`, the Python pipeline and the parity report. The comparison between the original, independent implementations is documented in the case study (section 7).
 
-![dbt lineage](docs/lineage.png)
+![dbt lineage](docs/dbt_lineage_graph.png)
 
 ### Python: core vs. optional modules
 
