@@ -1,0 +1,11 @@
+version: 2
+exposures:
+  - name: readiness_model
+    type: ml
+    maturity: low
+    owner:
+      name: Dominika Fryc
+      email: dominikafryc48@gmail.com
+    depends_on:
+      - ref('fct_daily_readiness')
+    description: "Python readiness model reads the mart for baselines, TRIMP and rule-based features."
